@@ -9,7 +9,7 @@ Welcome to the ip_011_Password_Generator wiki!
 <hr/>
 <h2>Интерфейс приложения</h2>
 <p><strong>Интерфейс:</strong> консольный. </p><hr/>
-<p>pwgen [pw_length ] [ num_pw ] [ OPTION ] </p>
+<p>pwgen [ num_pw ] [pw_length ] [ OPTION ] </p>
 <p>"-h" - Распечатать справку.</p>
 <p>"-0" - Использовать цифры в пароле.</p>
 <p>"-A" - Использовать заглавные буквы в пароле.</p>
